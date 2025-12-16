@@ -1,0 +1,73 @@
+OrderID,CustomerName,CustomerEmail,Country,OrderDate,AmountUSD,PaymentStatus,DeliveryTimeDays
+1051,Sarah Johnson,davidmiller51@gmail.com,us,1/1/2023,64.34,PAID,8
+1092,Sophia Harris,emiLydavis93@gmail.com,Canada,1/2/2023,97.52,Paid,12
+1014,Emily Davis,davidmiller14@shopnow.com,Canada,1/3/2023,146.55,PAID,9.7
+1071,  Sarah Johnson  ,emilydavis12@shopnow.com,USA,1/4/2023,50.43,Payed,8.5
+1060,Anna Lee,Michaelbrown85@yahoo.com,US,1/5/2023,75.71,Unpaid,7.2
+1020,   Anna Lee    ,emmaclark44@yahoo.com,United States,1/6/2023,60.55,paid,7.2
+1082,Emma Clark,danielthompson5@yahoo.com,USA,1/7/2023,143.72,Paid,200
+1086,Emily Davis,emmaclark91@gmail.com,United States,1/8/2023,62.64,pending,
+1074,Anna Lee,davidmiller61@gmail.com,UK,1/9/2023,50.69,Payed,9.7
+1074,Sarah Johnson,johnsmith26@yahoo.com,United States,1/10/2023,56.87,Payed,6.3
+1087,Emma Clark,danielthompson76@gmail.com,US,1/11/2023,74.57,pending,7.1
+1099,Sarah Johnson,michaelbrown69@shopnow.com,UK,1/12/2023,48.26,Pending,3.5
+1023,Emma Clark,danielthompson61@gmail.com,United States,1/13/2023,65.26,Payed,
+1002,Emily Davis,johnsmith50@yahoo.com,UK,1/14/2023,86.29,unpaid,2.6
+1021,Sophia Harris,sophiaharris78@shopnow.com,United States,1/15/2023,NA,Unpaid,7.9
+1052,David Miller,annalee31@gmail.com,US,1/16/2023,113.27,Paid,6.4
+1001,Daniel Thompson,emilydavis61@gmail.com,United States,1/17/2023,67.23,pending,1.8
+1087,Sophia Harris,emmaclark51@yahoo.com,United States,1/18/2023,NA,unpaid,10.2
+1029,Chris Wilson,davidmiller1@shopnow.com,United States,1/19/2023,90.84,pending,6.5
+1037,Sarah Johnson,johnsmith55@gmail.com,USA,1/20/2023,169.79,Paid,12.6
+1001,Chris Wilson,johnsmith1@yahoo.com,USA,1/21/2023,48.5,PAID,11.4
+1063,Sophia Harris,annalee86@gmail.com,USA,1/22/2023,156.94,Paid,4.4
+1059,Emma Clark,johnsmith0@shopnow.com,US,1/23/2023,NA,Pending,4.6
+1020,Daniel Thompson,sarahjohnson52@yahoo.com,UK,1/24/2023,89.16,Paid,3.5
+1032,Daniel Thompson,annalee31@shopnow.com,Canada,1/25/2023,66.42,Paid,2.2
+1075,John Smith,emilydavis54@shopnow.com,United States,1/26/2023,47.39,Pending,5.7
+1057,Daniel Thompson,sophiaharris16@shopnow.com,United States,1/27/2023,107.96,Unpaid,
+1021,David Miller,annalee23@gmail.com,US,1/28/2023,104,Payed,
+1088,Daniel Thompson,emilydavis97@yahoo.com,United States,1/29/2023,NA,Paid,9.6
+1048,Sophia Harris,annalee10@shopnow.com,USA,1/30/2023,-3.75,Pending,9.3
+1090,John Smith,johnsmith72@shopnow.com,Canada,1/31/2023,63.2,unpaid,8.7
+1058,Sophia Harris,annalee79@gmail.com,us,2/1/2023,85.57,PAID,
+1041,Sophia Harris,michaelbrown19@shopnow.com,United States,2/2/2023,80.07,PAID,3.7
+1091,Michael Brown,emilydavis18@yahoo.com,USA,2/3/2023,110.24,Paid,9.3
+1059,John Smith,michaelbrown18@shopnow.com,us,2/4/2023,157.34,Unpaid,5.4
+1079,Sophia Harris,,Canada,2/5/2023,96.55,Unpaid,
+1014,Michael Brown,sarahjohnson0@shopnow.com,us,2/6/2023,102.71,unpaid,7.2
+1061,Michael Brown,danielthompson88@yahoo.com,USA,2/7/2023,85.93,Paid,4.5
+1061,John Smith,davidmiller30@yahoo.com,UK,2/8/2023,NA,PAID,11.1
+1046,Chris Wilson,emmaclark98@shopnow.com,UK,2/9/2023,101.26,Unpaid,6.1
+1061,Emma Clark,emmaclark59@gmail.com,us,2/10/2023,109.96,Paid,7.1
+1050,David Miller,sarahjohnson0@yahoo.com,US,2/11/2023,152.36,pending,8.2
+1054,Emma Clark,chriswilson36@shopnow.com,us,2/12/2023,89.08,Unpaid,6.2
+1063,Daniel Thompson,davidmiller8@gmail.com,United States,2/13/2023,69.16,Pending,6.7
+1002,David Miller,michaelbrown18@shopnow.com,United States,2/14/2023,97.85,pending,9.5
+1050,Daniel Thompson,emilydavis23@yahoo.com,UK,2/15/2023,125.45,Payed,3.8
+1006,Sophia Harris,sophiaharris32@shopnow.com,US,2/16/2023,100.06,Unpaid,4.9
+1020,Sarah Johnson,johnsmith71@yahoo.com,USA,2/17/2023,122.43,PAID,4.1
+1072,John Smith,sophiaharris83@yahoo.com,United States,2/18/2023,53.24,paid,11.3
+1038,David Miller,michaelbrown88@shopnow.com,UK,2/19/2023,45.28,pending,4.9
+1017,David Miller,danielthompson92@yahoo.com,Canada,2/20/2023,58.2,Payed,6.6
+1003,Sophia Harris,sarahjohnson65@yahoo.com,UK,2/21/2023,29.3,unpaid,5.2
+1088,Chris Wilson,michaelbrown79@gmail.com,United States,2/22/2023,84.41,unpaid,6.1
+1059,Michael Brown,danielthompson99@gmail.com,United States,2/23/2023,NA,PAID,4.8
+1013,Sophia Harris,emilydavis32@yahoo.com,UK,2/24/2023,129.21,Unpaid,8.4
+1008,Anna Lee,chriswilson47@shopnow.com,USA,2/25/2023,28.35,Paid,3.9
+1089,Michael Brown,michaelbrown16@gmail.com,us,2/26/2023,142.2,Unpaid,2.9
+1052,John Smith,michaelbrown85@shopnow.com,United States,2/27/2023,40.75,PAID,5.3
+1001,Michael Brown,annalee29@yahoo.com,UK,2/28/2023,30.47,unpaid,4.6
+1083,Chris Wilson,annalee50@yahoo.com,UK,3/1/2023,47.01,Unpaid,3
+1091,Michael Brown,,US,3/2/2023,158.05,unpaid,6
+1059,John Smith,sarahjohnson20@yahoo.com,us,3/3/2023,78.4,pending,2
+1070,Chris Wilson,johnsmith27@shopnow.com,Canada,3/4/2023,NA,Payed,12.2
+1043,Emma Clark,johnsmith68@gmail.com,USA,3/5/2023,72.64,Paid,2.5
+1007,David Miller,michaelbrown3@shopnow.com,Canada,3/6/2023,76.4,pending,5.1
+1046,David Miller,johnsmith16@yahoo.com,us,3/7/2023,59.76,unpaid,5.8
+1034,Daniel Thompson,chriswilson5@shopnow.com,us,3/8/2023,NA,unpaid,12.1
+1077,Emma Clark,danielthompson36@gmail.com,us,3/9/2023,99.78,paid,1.8
+1080,Emma Clark,johnsmith45@gmail.com,Canada,3/10/2023,147.13,paid,7.4
+1035,Michael Brown,michaelbrown59@gmail.com,us,3/11/2023,5.02,pending,10.1
+1074,Anna Lee,davidmiller61@gmail.com,UK,1/9/2023,50.69,Payed,9.7
+1090,John Smith,johnsmith72@shopnow.com,Canada,1/31/2023,63.2,unpaid,8.7
